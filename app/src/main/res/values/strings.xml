@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Travel Ical</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="dont_have_account">Do not have an account?</string>
+    <string name="email">Email</string>
+    <string name="fullname">Fullname</string>
+    <string name="address">Address</string>
+    <string name="create">Create</string>
+    <string name="tahun">Tahun</string>
+    <string name="slogan">Slogan</string>
+    <string name="deskripsi">Deskripsi</string>
+    <string name="title">Card Title</string>
+    <string name="hallo">Hallo,  </string>
+    <string name="have_account">Already have an account</string>
+
+
+    <string name="promosi">Liburan hemat, bersama travel hebat!</string>
+
+</resources>
